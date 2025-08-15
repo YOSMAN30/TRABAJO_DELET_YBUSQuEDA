@@ -30,6 +30,9 @@ export class CarsController {
 
   @Delete(':id')
   remove(@Param('id') id: string) {
-    return `aqui se va a eliminar el carro cuyo id: ${id}`
+    return {
+      success : true,
+      carro_eliminado: id
+    }
   }
 }

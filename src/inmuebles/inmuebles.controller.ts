@@ -14,12 +14,14 @@ export class InmueblesController {
 
   @Get()
   findAll() {
-    return "aqui se van a consultar los inmuebles";
+    return this.
+inmueblesService.
+findAll()
   }
 
   @Get(':id')
   findOne(@Param('id') id: string) {
-    return `aqui se va a consultar el inmueble cuyo id es: ${id}`;
+    return this .inmueblesService.findOne(+id);
   }
 
   @Patch(':id')
